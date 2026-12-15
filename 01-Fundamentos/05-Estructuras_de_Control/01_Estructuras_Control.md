@@ -128,49 +128,6 @@ else:
 
 ```
 
-### Operador Ternario
-
-El operador ternario es una forma concisa de escribir sentencias `if-else` simples en una sola línea.
-
-***Sintaxis***
-
-```python
-valor_if_true if condición else valor_if_false
-```
-
-Así es como funciona:
-
-- Si la condition es **verdadera**, la expresión se evalúa como valor_if_true.
-- Si la condition es **falsa**, la expresión se evalúa como valor_if_false.
-
-El operador ternario es particularmente útil para *asignaciones condicionales simples* donde se desea elegir entre dos valores basándose en una condición.
-También puedes usar el operador ternario directamente dentro de una llamada a `print()`, sin asignar primero el resultado a una variable
-
-### Comprobaciones de pertenencia
-
-Las comprobaciones de pertenencia te permiten **verificar si un valor existe en una colección**, como una *lista*, una *tupla*, un *conjunto* o un *diccionario*, usando `in` y `not in`. Las comprobaciones de pertenencia regresan un `True` o `False` según sea el caso.
-
-***Sintaxis***
-
-```python
-#Comprueba si existe un valor
-valor in colección 
-
-#comprueba si no existe un valor
-valor in not colección
-
-```
-
-> [!NOTE]
-> En los diccionarios, las comprobaciones de pertenencia se aplican a las claves de forma predeterminada
-> **Ejemplo:**
-
- ```python
- my_dict = {"name": "Alice", "age": 25}
- print("name" in my_dict)  # True
- print("Alice" in my_dict)  # False
- ```
-
 ---
 
 ## Estructura Bucle / loop
@@ -312,7 +269,6 @@ for x in range(2):
    1. [Condicionales Simples `if-else`](/01-Fundamentos/05-Estructuras_de_Control/02_Condicionales_Simples.py)
    2. [Condicionales `elif`](/01-Fundamentos/05-Estructuras_de_Control/03_Condicionales_elif.py)
    3. [Condicionales Anidados](/01-Fundamentos/05-Estructuras_de_Control/04_Condicionales_anidados.py)
-   4. [Operador Ternario](/01-Fundamentos/05-Estructuras_de_Control/09_Operador_Ternario.py)
 2. **Estructura Bucle / Loop**
    1. [Ejemplo Estructura `for`](/01-Fundamentos/05-Estructuras_de_Control/05_Estructura_for.py)
    2. [Ejemplo Estructura `while`](/01-Fundamentos/05-Estructuras_de_Control/06_Estructura_while.py)
