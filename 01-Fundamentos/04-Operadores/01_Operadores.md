@@ -83,7 +83,27 @@ Los operadores relacionales se utilizan para comparar dos valores, que pueden se
 
 ---
 
-## Pertenencia *in*
+## Operador Ternario
+
+El operador ternario es una forma concisa de escribir sentencias `if-else` simples en una sola línea.
+
+***Sintaxis***
+
+```python
+valor_if_true if condición else valor_if_false
+```
+
+Así es como funciona:
+
+- Si la condition es **verdadera**, la expresión se evalúa como valor_if_true.
+- Si la condition es **falsa**, la expresión se evalúa como valor_if_false.
+
+El operador ternario es particularmente útil para *asignaciones condicionales simples* donde se desea elegir entre dos valores basándose en una condición.
+También puedes usar el operador ternario directamente dentro de una llamada a `print()`, sin asignar primero el resultado a una variable
+
+---
+
+## Comprobaciones de pertenencia
 
 El operador de pertenencia ``in`` se utiliza para verificar si un elemento o subcadena se encuentra dentro de una colección o secuencia (como listas, tuplas, cadenas de texto, diccionarios o conjuntos).
 
@@ -109,10 +129,41 @@ elemento not in secuencia
 <!-- markdownlint-enable MD033 -->
 ---
 
+## Comprobaciones de identidad
+
+Los operadores `is` e `is not` comprueban la identidad del objeto en la memoria, no solo la igualdad de valores como `==`.
+
+- Uso de `is` para comprobar si las variables se refieren al mismo objeto:
+
+  ```python
+  a = [1, 2, 3]
+  b = a
+  c = [1, 2, 3]
+  print(a is b)  # Salida: True
+  print(a is c)  # Salida: False
+  ```
+  
+- Uso de `is not` para comprobar si las variables se refieren a objetos diferentes:
+
+  ```python
+  x = 5
+  y = 5
+  z = 10
+  print(x is not y)  # Salida: False
+  print(x is not z)  # Salida: True
+  ```
+  
+> [!NOTE]
+> Las comprobaciones de identidad determinan si dos variables apuntan al mismo objeto en la memoria, no solo si tienen el mismo valor.
+
+---
+
 ## Ejemplo Practico
 
-- [Ejemplo Operadores](/01-Fundamentos/04-Operadores/02_Ejemplo_Operadores.py)
-- [Operadores de pertenencia](/01-Fundamentos/04-Operadores/03_Operador_Pertenencia_in.py)
+1. [Ejemplo Operadores](/01-Fundamentos/04-Operadores/02_Ejemplo_Operadores.py)
+2. [Operador Ternario](/01-Fundamentos/04-Operadores/03_Operador_Ternario.py)
+3. [Comprobaciones de pertenencia](/01-Fundamentos/04-Operadores/04_Operador_Pertenencia.py)
+4. [Comprobaciones de identidad](/01-Fundamentos/04-Operadores/05_Comprobaciones_identidad.py)
 
 ---
 
