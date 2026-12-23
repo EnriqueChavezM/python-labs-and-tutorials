@@ -334,6 +334,8 @@ Los diccionarios anidados son **útiles cuando** necesitas agrupar información 
 
 ## Conjuntos
 
+Un conjunto es una colección de elementos únicos que no puede contener valores duplicados.
+
 ### Creación y Operaciones Básicas
 
 Para crear un conjunto, utiliza llaves o la función `set()`:
@@ -356,18 +358,14 @@ Los conjuntos admiten operaciones matemáticas de conjuntos como:
 
 Los conjuntos en Python tienen varios métodos incorporados para manipular y acceder a los elementos. Algunos métodos comunes son:
 
-- *.add(elemento):* Agrega un elemento al conjunto.
-  - ***Sintaxis*** `Nombre_conjunto.add(elemento)`
-- *.remove(elemento):* Elimina un elemento del conjunto. Si el elemento no existe, genera un error.
-  - ***Sintaxis*** `Nombre_conjunto.remove(elemento)`
-- *.discard(elemento):* Elimina un elemento del conjunto si está presente. Si el elemento no existe, no hace nada.
-  - ***Sintaxis*** `Nombre_conjunto.discard(elemento)`
-- *.pop():* Elimina un elemento aleatorio del conjunto
-  - ***Sintaxis*** `Nombre_conjunto.pop()`
-- *.union():* Realiza una fusión entre 2 conjuntos
-  - ***Sintaxis*** `Nombre_conjunto.union(Nombre_conjunto2)`
-- *.clear():/ Elimina todos los elementos del conjunto.
-  - ***Sintaxis*** `Nombre_conjunto.clear()`
+| Método | Descripción | Sintaxis |
+| :---: | :--- | :---: |
+| `.add(elemento)` | Agrega un elemento al conjunto. | `Nombre_conjunto.add(elemento)` |
+| `.remove(elemento)` | Elimina un elemento del conjunto. Si el elemento no existe, genera un error. | `Nombre_conjunto.remove(elemento)` |
+| `.discard(elemento)` | Elimina un elemento del conjunto si está presente. Si el elemento no existe, no hace nada. | `Nombre_conjunto.discard(elemento)` |
+| `.pop()` | Elimina un elemento aleatorio del conjunto. Lanza un `KeyError` si el conjunto está vacío | `Nombre_conjunto.pop()` |
+| `.union()` | Realiza una fusión entre 2 conjuntos | `Nombre_conjunto.union(Nombre_conjunto2)` |
+| `.clear()` | Elimina todos los elementos del conjunto. | `Nombre_conjunto.clear()` |
 
 ---
 
