@@ -13,8 +13,6 @@ Nos permite controlar el flujo de ejecución de un programa
     - [Estructura `if-else`](#estructura-if-else)
     - [Estructura `if-elif-else`](#estructura-if-elif-else)
     - [Condicionales anidados](#condicionales-anidados)
-    - [Operador Ternario](#operador-ternario)
-    - [Comprobaciones de pertenencia](#comprobaciones-de-pertenencia)
   - [Estructura Bucle / loop](#estructura-bucle--loop)
     - [Estructura `for`](#estructura-for)
     - [Estructura `while`](#estructura-while)
