@@ -29,6 +29,7 @@ Las estructuras de datos nos permiten organizar y almacenar datos de manera efic
     - [Métodos de Conjuntos](#métodos-de-conjuntos)
   - [Casting de Datos](#casting-de-datos)
     - [Casting de listas](#casting-de-listas)
+    - [Casting de Conjunto](#casting-de-conjunto)
   - [Ejemplos Prácticos](#ejemplos-prácticos)
 
 ---
@@ -349,10 +350,10 @@ Nombre_conjunto2 = set([valor1, valor2, ..., valor_n])
 
 Los conjuntos admiten operaciones matemáticas de conjuntos como:
 
-- Unión (``|``)
-- Intersección (``&``)
-- Diferencia (``-``)
-- Diferencia simétrica (``^``).
+- Unión (`|` o `union()`)
+- Intersección (`&` o `intersection()`)
+- Diferencia (`-` o `difference()`)
+- Diferencia simétrica (`^` o `symmetric_difference()`).
 
 ### Métodos de Conjuntos
 
@@ -364,7 +365,10 @@ Los conjuntos en Python tienen varios métodos incorporados para manipular y acc
 | `.remove(elemento)` | Elimina un elemento del conjunto. Si el elemento no existe, genera un error. | `Nombre_conjunto.remove(elemento)` |
 | `.discard(elemento)` | Elimina un elemento del conjunto si está presente. Si el elemento no existe, no hace nada. | `Nombre_conjunto.discard(elemento)` |
 | `.pop()` | Elimina un elemento aleatorio del conjunto. Lanza un `KeyError` si el conjunto está vacío | `Nombre_conjunto.pop()` |
-| `.union()` | Realiza una fusión entre 2 conjuntos | `Nombre_conjunto.union(Nombre_conjunto2)` |
+| `.union()` | Realiza una fusión entre 2 conjuntos. | `Nombre_conjunto.union(Nombre_conjunto2)` |
+| `intersection()` | Devuelve los elementos comunes a ambos conjuntos. | `Nombre_conjunto.intersection(Nombre_conjunto2)` |
+| `difference()` | Devuelve los elementos que están en el primer conjunto, pero no en el segundo. | `Nombre_conjunto.difference(Nombre_conjunto2)` |
+| `symmetric_difference()` | Devuelve los elementos que están en uno de los conjuntos, pero no en ambos. | `Nombre_conjunto.symmetric_difference(Nombre_conjunto2)` |
 | `.clear()` | Elimina todos los elementos del conjunto. | `Nombre_conjunto.clear()` |
 
 ---
@@ -401,15 +405,30 @@ Puedes usar la función ``list()`` para convertir iterables como tuplas, cadenas
   print(my_list)  # [0, 1, 2, 3, 4]
   ```
 
+### Casting de Conjunto
+
+Puedes convertir una lista en un conjunto usando la función `set()`. Convertir una lista en un conjunto la transforma en un conjunto que contiene solo elementos únicos.
+
+**Ejemplo**
+
+```python
+my_list = [1, 2, 2, 3, 4, 4, 5]
+my_set = set(my_list)
+print(my_set) # Output: {1, 2, 3, 4, 5}
+```
+
 ---
 
 ## Ejemplos Prácticos
 
-- [Ejemplo Listas](/01-Fundamentos/06-Estructuras_de_Datos/02_Listas.py)
-- [Ejemplo Tuplas](/01-Fundamentos/06-Estructuras_de_Datos/03_Tuplas.py)
-- [Ejemplo Diccionarios](/01-Fundamentos/06-Estructuras_de_Datos/04_Diccionarios.py)
-- [Ejemplo Conjuntos](/01-Fundamentos/06-Estructuras_de_Datos/05_Conjuntos.py)
-- [Ejemplo Casting de Datos](/01-Fundamentos/06-Estructuras_de_Datos/06_Casting_Estructura_Datos.py)
+- [Listas](/01-Fundamentos/06-Estructuras_de_Datos/02_Listas.py)
+- [Tuplas](/01-Fundamentos/06-Estructuras_de_Datos/03_Tuplas.py)
+- [Diccionarios](/01-Fundamentos/06-Estructuras_de_Datos/04_Diccionarios.py)
+- [Conjuntos](/01-Fundamentos/06-Estructuras_de_Datos/05_Conjuntos.py)
+  - [Metodos Conjuntos](/01-Fundamentos/06-Estructuras_de_Datos/05_1_Metodos_Conjuntos.py)
+- *Casting de Datos*
+  - [Casting de listas](/01-Fundamentos/06-Estructuras_de_Datos/06_Casting_listas.py)
+  - [Casting de Conjunto](/01-Fundamentos/06-Estructuras_de_Datos/07_Casting_Conjunto.py)
 
 ---
 
